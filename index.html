@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Porfile Portfolio</title>
+
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+      <div class="sidebar">
+        <!-- profile -->
+        <div class="profile">
+          <img src="./selftpic.jpg" alt="" />
+          <h2>Shriman pate</h2>
+          <p>Fullstack Developer</p>
+        </div>
+        <!-- contact -->
+        <div class="contact">
+          <div class="email">
+            <h3 class="label">Email</h3>
+            <a class="value" href="mailto:shrimanp304@gmail.com"
+              >shrimanp304@gmail.com</a
+            >
+          </div>
+          <div class="phone">
+            <h3 class="label">Phone</h3>
+            <a class="value" href="tel:7692939353">7692939353</a>
+          </div>
+          <div class="location">
+            <h3 class="value" class="label">Location</h3>
+            <p>Jabalpur</p>
+          </div>
+        </div>
+        <!-- social  -->
+        <div class="social">
+          <a href="https://linkedin.com/in/shriman-patel-343657295"
+            ><i class="fa-brands fa-linkedin linkendin"></i
+          ></a>
+          <a href="https://github.com/shriman-patel">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+    <div class="main-container">
+      <!-- sidebar -->
+    <div class="sidebar-spacer"></div>
+
+      <!-- main-content -->
+      <div class="main-content">
+        <!-- navigation -->
+        <div id="navigation">
+          <nav>
+            <a href="#about" class="active">About</a>
+            <a href="#skill">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#portfolio">Portfolio</a>
+          </nav>
+        </div>
+
+        <!-- about me -->
+        <div id="about">
+          <h2 class="heading">About me</h2>
+          <div class="line"></div>
+          <p class="con">
+            I'm an undergraduate student in computer science and engineering,
+            with a strong interest in solving problem and creating new solution.
+            I Possess Strong skills in Programming and software development and
+            am always looking for ways to apply. team in real world project. I
+            enjoy working with team finding creative answer to complex issues.
+          </p>
+        </div>
+        <!-- Skills -->
+        <div id="skill">
+          <h2 class="heading">Skills</h2>
+          <div class="line"></div>
+          <div class="grid-container">
+
+            <div class="item">
+                <img src="https://simpleicons.org/icons/datastax.svg" alt="">
+              <h3>DATA STRUCTURE</h3>
+            </div>
+
+              <div class="item">
+              <img
+                src="data:image/png;base64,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"
+                alt=""
+              />
+              <h3>JAVA</h3>
+              </div>
+
+            <div class="item">
+              <img src="https://simpleicons.org/icons/cplusplus.svg" alt="" />
+              <h3>CPP</h3>
+            </div>
+             
+            <div class="item">
+              <img src="https://simpleicons.org/icons/c.svg" alt="" />
+              <h3>C</h3>
+            </div>
+
+            <div class="item">
+              <img src="https://simpleicons.org/icons/python.svg" alt="" />
+              <h3>Python</h3>
+            </div>
+
+           <div class="item">
+              <img src="https://simpleicons.org/icons/git.svg" alt="" />
+              <h3>Git & Github</h3>
+            </div>
+
+            <div class="item">
+              <img src="https://simpleicons.org/icons/html5.svg" alt="" />
+              <h3>HTML</h3>
+            </div>
+
+            <div class="item">
+              <img src="https://simpleicons.org/icons/css.svg" alt="" />
+              <h3>CSS</h3>
+            </div>
+
+            <div class="item">
+              <img src="https://simpleicons.org/icons/javascript.svg" alt="" />
+              <h3>JAVASCRIPT</h3>
+            </div>
+
+            <div class="item">
+              <img src="https://simpleicons.org/icons/react.svg" alt="" />
+              <h3>REACT</h3>
+            </div>
+
+            <div class="item">
+              <img src="https://simpleicons.org/icons/nodedotjs.svg" alt="" />
+              <h3>NODE.JS</h3>
+            </div>
+
+            <div class="item">
+              <img src="https://simpleicons.org/icons/mysql.svg" alt="" />
+              <h3>MY SQL</h3>
+            </div>
+
+          </div>
+        </div>
+
+
+
+        <!-- Education -->
+        <div id="education">
+          <h2 class="heading">Education</h2>
+          <div class="line"></div>
+          <div class="edtech">
+            <div class="edfirst">
+              <div class="year">2023-2027</div>
+              <h3 class="degree">Bachelor Of Technology In CSE</h3>
+              <p class="college">Shri Ran Group Of Jabalpur</p>
+              <p class="learning">
+                Focused on software development, algorithms, and web technology,
+                with complementary studies in core computer science areas: DBMS,
+                Computer Networks, and Operating Systems
+              </p>
+              <div class="goal"></div>
+            </div>
+            <div class="edsecond">
+              <div class="year">2022-2023</div>
+              <h3 class="degree">Senior Secondary</h3>
+              <p class="college">
+                Maharashtra Higher Secondary School Jabalpur
+              </p>
+              <div class="goal"></div>
+            </div>
+            <div class="liner"></div>
+          </div>
+        </div>
+        <!-- portfolio -->
+        <div id="portfolio">
+          <h2 class="heading">Portfolio</h2>
+          <div class="line"></div>
+          <div class="project-container">
+            <div class="project">
+                <a href="https://travelling-xyax.onrender.com/listings">
+              <img
+               src="https://plus.unsplash.com/premium_photo-1661962739798-0af59dc30d14?q=80&w=1129&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt=""
+              />
+              <div class="card">
+                <h3>Online Marketplace Plateform</h3>
+                <p>A website that connects hosts who rent properties with guests who book stays.</p>
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+              </a>
+            </div>
+            <div class="project">
+                <a href="https://video-chat-appfrontend.onrender.com">
+              <img
+           src="https://plus.unsplash.com/premium_photo-1661495975474-7816dff2b63a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"      
+          alt=""
+              />
+              <div class="card">
+                <h3>Online Communication Plateform</h3>
+                <p>A website that provides real-time Audio Video and chat Services for online meeting and Collaboration</p>
+                <span>React</span><span>JS</span><span>WebRTC</span><span>Socket.io</span>
+              </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+</div>
+   
+  </body>
+</html>
